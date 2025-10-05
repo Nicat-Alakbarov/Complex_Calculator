@@ -1,0 +1,16 @@
+C:\Users\Nicat\Desktop\C#\Complex Calculator\obj\Debug\net8.0-windows\Complex_Calculator.Form1.resources
+C:\Users\Nicat\Desktop\C#\Complex Calculator\obj\Debug\net8.0-windows\Complex Calculator.csproj.GenerateResource.cache
+C:\Users\Nicat\Desktop\C#\Complex Calculator\obj\Debug\net8.0-windows\Complex Calculator.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Nicat\Desktop\C#\Complex Calculator\obj\Debug\net8.0-windows\Complex Calculator.AssemblyInfoInputs.cache
+C:\Users\Nicat\Desktop\C#\Complex Calculator\obj\Debug\net8.0-windows\Complex Calculator.AssemblyInfo.cs
+C:\Users\Nicat\Desktop\C#\Complex Calculator\obj\Debug\net8.0-windows\Complex Calculator.csproj.CoreCompileInputs.cache
+C:\Users\Nicat\Desktop\C#\Complex Calculator\bin\Debug\net8.0-windows\Complex Calculator.exe
+C:\Users\Nicat\Desktop\C#\Complex Calculator\bin\Debug\net8.0-windows\Complex Calculator.deps.json
+C:\Users\Nicat\Desktop\C#\Complex Calculator\bin\Debug\net8.0-windows\Complex Calculator.runtimeconfig.json
+C:\Users\Nicat\Desktop\C#\Complex Calculator\bin\Debug\net8.0-windows\Complex Calculator.dll
+C:\Users\Nicat\Desktop\C#\Complex Calculator\bin\Debug\net8.0-windows\Complex Calculator.pdb
+C:\Users\Nicat\Desktop\C#\Complex Calculator\obj\Debug\net8.0-windows\Complex Calculator.dll
+C:\Users\Nicat\Desktop\C#\Complex Calculator\obj\Debug\net8.0-windows\refint\Complex Calculator.dll
+C:\Users\Nicat\Desktop\C#\Complex Calculator\obj\Debug\net8.0-windows\Complex Calculator.pdb
+C:\Users\Nicat\Desktop\C#\Complex Calculator\obj\Debug\net8.0-windows\Complex Calculator.genruntimeconfig.cache
+C:\Users\Nicat\Desktop\C#\Complex Calculator\obj\Debug\net8.0-windows\ref\Complex Calculator.dll
